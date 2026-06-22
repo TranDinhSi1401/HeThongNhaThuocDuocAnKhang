@@ -1,0 +1,410 @@
+﻿[
+  {
+    "_id": "KH-00000",
+    "hoTenDem": "Khách",
+    "ten": "Vãng Lai",
+    "phone": "0000000000",
+    "points": 337818,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00001",
+    "hoTenDem": "Nguyễn Thị",
+    "ten": "Lan",
+    "phone": "0909000001",
+    "points": 3893,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00002",
+    "hoTenDem": "Trần Văn",
+    "ten": "Hùng",
+    "phone": "0909000002",
+    "points": 4784,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00003",
+    "hoTenDem": "Lê Thị",
+    "ten": "Mai",
+    "phone": "0909000003",
+    "points": 5710,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00004",
+    "hoTenDem": "Phạm Văn",
+    "ten": "Tuấn",
+    "phone": "0909000004",
+    "points": 5938,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00005",
+    "hoTenDem": "Hoàng Thị",
+    "ten": "Thu",
+    "phone": "0909000005",
+    "points": 4470,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00006",
+    "hoTenDem": "Vũ Văn",
+    "ten": "Nam",
+    "phone": "0909000006",
+    "points": 3241,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00007",
+    "hoTenDem": "Đặng Thị",
+    "ten": "Hương",
+    "phone": "0909000007",
+    "points": 3798,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00008",
+    "hoTenDem": "Bùi Văn",
+    "ten": "Minh",
+    "phone": "0909000008",
+    "points": 5043,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00009",
+    "hoTenDem": "Đỗ Thị",
+    "ten": "Linh",
+    "phone": "0909000009",
+    "points": 6242,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00010",
+    "hoTenDem": "Ngô Văn",
+    "ten": "Sơn",
+    "phone": "0909000010",
+    "points": 4363,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00011",
+    "hoTenDem": "Trịnh Thị",
+    "ten": "Hà",
+    "phone": "0909000011",
+    "points": 2827,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00012",
+    "hoTenDem": "Lý Văn",
+    "ten": "Hải",
+    "phone": "0909000012",
+    "points": 4807,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00013",
+    "hoTenDem": "Vương Thị",
+    "ten": "Yến",
+    "phone": "0909000013",
+    "points": 7107,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00014",
+    "hoTenDem": "Dương Văn",
+    "ten": "Phong",
+    "phone": "0909000014",
+    "points": 3935,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00015",
+    "hoTenDem": "Mai Thị",
+    "ten": "Nga",
+    "phone": "0909000015",
+    "points": 2142,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00016",
+    "hoTenDem": "Tô Văn",
+    "ten": "Tài",
+    "phone": "0909000016",
+    "points": 4858,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00017",
+    "hoTenDem": "Hồ Thị",
+    "ten": "Cúc",
+    "phone": "0909000017",
+    "points": 8452,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00018",
+    "hoTenDem": "Châu Văn",
+    "ten": "Kiệt",
+    "phone": "0909000018",
+    "points": 8792,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00019",
+    "hoTenDem": "Đinh Thị",
+    "ten": "Trang",
+    "phone": "0909000019",
+    "points": 2468,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00020",
+    "hoTenDem": "Đoàn Văn",
+    "ten": "Dũng",
+    "phone": "0909000020",
+    "points": 4604,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00021",
+    "hoTenDem": "Lâm Thị",
+    "ten": "Thảo",
+    "phone": "0909000021",
+    "points": 8724,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00022",
+    "hoTenDem": "Phùng Văn",
+    "ten": "Long",
+    "phone": "0909000022",
+    "points": 8713,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00023",
+    "hoTenDem": "Giang Thị",
+    "ten": "Huyền",
+    "phone": "0909000023",
+    "points": 5507,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00024",
+    "hoTenDem": "Huỳnh Văn",
+    "ten": "Đức",
+    "phone": "0909000024",
+    "points": 4966,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00025",
+    "hoTenDem": "Lưu Thị",
+    "ten": "Diệp",
+    "phone": "0909000025",
+    "points": 8991,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00026",
+    "hoTenDem": "Mạc Văn",
+    "ten": "Trung",
+    "phone": "0909000026",
+    "points": 6069,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00027",
+    "hoTenDem": "Nguyễn Trần",
+    "ten": "Anh",
+    "phone": "0909000027",
+    "points": 3541,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00028",
+    "hoTenDem": "Phan Lê",
+    "ten": "Quỳnh",
+    "phone": "0909000028",
+    "points": 5523,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00029",
+    "hoTenDem": "Thái Văn",
+    "ten": "Bảo",
+    "phone": "0909000029",
+    "points": 6805,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00030",
+    "hoTenDem": "Trần Lê",
+    "ten": "Uyên",
+    "phone": "0909000030",
+    "points": 8549,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00031",
+    "hoTenDem": "Võ Hoàng",
+    "ten": "Tú",
+    "phone": "0909000031",
+    "points": 8591,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00032",
+    "hoTenDem": "Lê Nguyễn",
+    "ten": "Phúc",
+    "phone": "0909000032",
+    "points": 9836,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00033",
+    "hoTenDem": "Ngô Đặng",
+    "ten": "My",
+    "phone": "0909000033",
+    "points": 8233,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00034",
+    "hoTenDem": "Vương Đình",
+    "ten": "Khánh",
+    "phone": "0909000034",
+    "points": 9074,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00035",
+    "hoTenDem": "HoàngPhúc",
+    "ten": "Thịnh",
+    "phone": "0909000035",
+    "points": 9052,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00036",
+    "hoTenDem": "Bùi Trần",
+    "ten": "Ngọc",
+    "phone": "0909000036",
+    "points": 5676,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00037",
+    "hoTenDem": "Cao Minh",
+    "ten": "Tâm",
+    "phone": "0909000037",
+    "points": 5030,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00038",
+    "hoTenDem": "Đàm Vĩnh",
+    "ten": "Phát",
+    "phone": "0909000038",
+    "points": 8654,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00039",
+    "hoTenDem": "Đinh Gia",
+    "ten": "Hân",
+    "phone": "0909000039",
+    "points": 7842,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00040",
+    "hoTenDem": "Hà Tuấn",
+    "ten": "Vũ",
+    "phone": "0909000040",
+    "points": 8844,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00041",
+    "hoTenDem": "Kiều Thị",
+    "ten": "Trinh",
+    "phone": "0909000041",
+    "points": 105,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00042",
+    "hoTenDem": "Lại Văn",
+    "ten": "Quyết",
+    "phone": "0909000042",
+    "points": 0,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00043",
+    "hoTenDem": "Lương Thị",
+    "ten": "Dịu",
+    "phone": "0909000043",
+    "points": 52,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00044",
+    "hoTenDem": "Ngụy Văn",
+    "ten": "Hiếu",
+    "phone": "0909000044",
+    "points": 19,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00045",
+    "hoTenDem": "Ôn Thị",
+    "ten": "Như",
+    "phone": "0909000045",
+    "points": 0,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00046",
+    "hoTenDem": "Quách Văn",
+    "ten": "Tân",
+    "phone": "0909000046",
+    "points": 91,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00047",
+    "hoTenDem": "Sơn Thị",
+    "ten": "Kim",
+    "phone": "0909000047",
+    "points": 240,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00048",
+    "hoTenDem": "Thạch Văn",
+    "ten": "Phi",
+    "phone": "0909000048",
+    "points": 0,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00049",
+    "hoTenDem": "Tiêu Thị",
+    "ten": "Ngân",
+    "phone": "0909000049",
+    "points": 14,
+    "isDeleted": false
+  },
+  {
+    "_id": "KH-00050",
+    "hoTenDem": "Uông Văn",
+    "ten": "Đạt",
+    "phone": "0909000050",
+    "points": 38,
+    "isDeleted": false
+  }
+]
